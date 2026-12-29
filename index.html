@@ -1,23 +1,126 @@
-<!doctype html><html lang="pt-BR"><head><meta property="og:type" content="website">
-
-<meta property="og:title" 
-content="NoteLion Tec | Assistência Técnica">
-
-<meta property="og:description" 
-content="Assistência técnica especializada em notebooks, computadores, videogames e retrô games no Tatuapé.">
-
-<meta property="og:image" content="https://noteliontec.github.io/leao.jpeg">
-<meta property="og:image:secure_url" content="https://noteliontec.github.io/leao.jpeg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:alt" content="Leão NoteLion Tec">
-<meta property="og:url" content="https://noteliontec.github.io/">
-*{box-sizing:border-box}body{margin:0;background:#07101f;color:white;font:16px system-ui;line-height:1.6}a{color:inherit;text-decoration:none}header{position:sticky;top:0;background:#050b15ee;z-index:2;border-bottom:1px solid #173c68}nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}nav img{width:54px;border-radius:50%}nav div{display:flex;gap:18px}main section,footer{padding:55px 20px;max-width:1100px;margin:auto}.hero{display:flex;align-items:center;gap:35px;min-height:65vh}.hero img{width:min(42%,340px);border-radius:50%;box-shadow:0 0 35px #007cff66}h1{font-size:clamp(32px,6vw,58px);line-height:1.1;margin:0}h2{color:#59caff;font-size:30px}.button{display:inline-block;background:linear-gradient(90deg,#0055ff,#00aaff);padding:12px 23px;border-radius:8px;font-weight:bold;margin-top:15px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}.cards article{background:#101e32;border:1px solid #19467b;padding:22px;border-radius:14px}.cards h3{color:#55caff}.contact{background:#10233d;border-radius:18px;padding:25px}footer{border-top:1px solid #173c68;text-align:center;font-size:14px}small{color:#b6c8e3}@media(max-width:650px){.hero{flex-direction:column-reverse;text-align:center;min-height:auto}.hero img{width:75%}nav div{gap:10px;font-size:13px}}
-</style></head><body><header><nav><a href="#"><img src="leao.jpeg" alt="Leão NoteLion Tec"><strong>Note<span style="color:#45bfff">Lion</span> Tec</strong></a><div><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div></nav></header><main><section class="hero"><div><small>TECNOLOGIA • MANUTENÇÃO • GAMES</small><h1>Seu equipamento em boas mãos.</h1><p>Assistência técnica especializada em notebooks, computadores, videogames e retro games.</p><a class="button" href="#contato">Solicitar orçamento</a></div><img src="leao.jpeg" alt="Leão da marca NoteLion Tec"></section><section id="servicos"><h2>Nossos serviços</h2><div class="cards"><article><h3>Notebooks</h3><p>Manutenção, limpeza, upgrades, troca de SSD e reparos em placas.</p></article><article><h3>Computadores</h3><p>Diagnóstico, manutenção preventiva e corretiva, montagem e upgrades.</p></article><article><h3>Videogames</h3><p>Assistência técnica para consoles, controles e manutenção especializada.</p></article><article><h3>Retro Games</h3><p>Manutenção e recuperação de consoles clássicos.</p></article><article><h3>PC Gamer</h3><p>Montagem personalizada, limpeza e otimização do seu computador.</p></article><article><h3>Laboratório próprio</h3><p>Atendimento técnico e análise especializada dos equipamentos.</p></article></div></section><section id="sobre"><h2>Sobre a NoteLion Tec</h2><p>A HeadShot Infogame agora é **NoteLion Tec!**
-
-Mudamos de nome, mas nossa essência continua a mesma. Seguimos com o mesmo atendimento, compromisso, qualidade e dedicação que nossos clientes já conhecem.
-
-Continuamos oferecendo assistência técnica especializada em notebooks, computadores, videogames e retrô games, com laboratório próprio e profissionalismo.
-
-**Nome novo, mesma confiança e a qualidade de sempre!**.</p></section><section id="contato"><div class="contact"><h2>Entre em contato</h2><p>Solicite seu orçamento e tire suas dúvidas sobre nossos serviços.</p><p><strong>WhatsApp:</strong> <span id="fone">Cadastre seu número</span></p><p><strong>Endereço:</strong> <span id="endereco">Rua Cantagalo, 85 – Tatuapé, São Paulo – SP</span></p><p><strong>Horário:</strong> <span id="horario">Segunda a sexta: 9h30 às 17h30 | Sábado: 10h às 13h</span></p><a id="whats" class="button" href="mailto:contato@example.com">Configurar WhatsApp</a></div></section></main><footer>NoteLion Tec © antiga headshot infogame  <span id="ano"></span> • Assistência técnica</footer><script>
-const config={whatsapp:'noteliontec',endereco:'',horario:''};document.getElementById('ano').textContent=new Date().getFullYear();if(config.whatsapp){let a=document.getElementById('whats');a.href='https://wa.me/'+config.whatsapp;a.textContent='Conversar no WhatsApp';document.getElementById('fone').textContent=config.whatsapp;}else{document.getElementById('whats').style.display='none'}if(config.endereco)document.getElementById('endereco').textContent=config.endereco;if(config.horario)document.getElementById('horario').textContent=config.horario;
-</script></body></html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NoteLion Tec | Assistência Técnica</title>
+  <meta name="description" content="Assistência técnica especializada em notebooks, computadores, videogames e retro games no Tatuapé.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NoteLion Tec | Assistência Técnica">
+  <meta property="og:description" content="Notebooks, computadores, videogames e retro games. Conheça a nova NoteLion Tec!">
+  <meta property="og:url" content="https://noteliontec.github.io/">
+  <meta property="og:image" content="https://noteliontec.github.io/leao.jpeg">
+  <meta property="og:image:secure_url" content="https://noteliontec.github.io/leao.jpeg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Leão NoteLion Tec">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://noteliontec.github.io/leao.jpeg">
+  <style>
+    *{box-sizing:border-box}
+    :root{color-scheme:dark;--bg:#07101f;--panel:#101e32;--blue:#00bfff;--white:#f4f8ff;--muted:#b6c6dc}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--white);font:16px/1.6 system-ui,Arial,sans-serif}
+    a{color:inherit}
+    .wrap{width:min(1100px,calc(100% - 36px));margin:auto}
+    header{border-bottom:1px solid #24354d;background:#091525}
+    nav{display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:74px}
+    .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:22px;font-weight:800}
+    .brand img{width:48px;height:48px;object-fit:contain;border-radius:50%}
+    .brand span{color:var(--blue)}
+    nav .links{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
+    nav .links a{text-decoration:none}
+    .hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:30px;padding:70px 0}
+    h1{font-size:clamp(32px,6vw,55px);line-height:1.1;margin:12px 0}
+    h2{font-size:30px;line-height:1.2;color:var(--blue);margin:0 0 22px}
+    h3{margin:0 0 8px}
+    p{color:var(--muted)}
+    .hero img{width:min(100%,340px);justify-self:center;border-radius:50%}
+    .btn{display:inline-block;border:0;border-radius:9px;padding:12px 22px;background:linear-gradient(100deg,#0077ff,#00bfff);color:white;font-weight:700;text-decoration:none;cursor:pointer;font:inherit}
+    .hero .btn{margin-top:12px}
+    section{padding:30px 0}
+    .carousel{display:flex;gap:15px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-color:#1d6b9a #101e32}
+    .service{flex:0 0 280px;scroll-snap-align:start;background:var(--panel);border:1px solid #223854;border-radius:16px;padding:23px;min-height:170px}
+    .service h3{color:#5dccff}
+    .service p{margin:0}
+    .controls{display:flex;gap:8px;margin-top:8px}
+    .controls button{border:1px solid #28577b;background:#10253e;color:white;border-radius:8px;padding:7px 16px;cursor:pointer;font-size:20px}
+    .about,.contact{background:var(--panel);border:1px solid #223854;border-radius:18px;padding:28px}
+    .about p,.contact p{margin:0 0 14px}
+    .contact strong{color:white}
+    footer{border-top:1px solid #24354d;text-align:center;margin-top:35px;padding:22px;color:var(--muted);font-size:14px}
+    @media(max-width:650px){nav{padding:10px 0;flex-wrap:wrap}nav .links{gap:12px}.hero{grid-template-columns:1fr;padding:40px 0}.hero img{width:min(75%,260px)}section{padding:22px 0}.about,.contact{padding:20px}}
+  </style>
+</head>
+<body>
+<header>
+  <nav class="wrap">
+    <a class="brand" href="#"><img src="leao.jpeg" alt="Leão NoteLion Tec">Note<span>Lion</span> Tec</a>
+    <div class="links"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></div>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <p>Assistência técnica no Tatuapé</p>
+      <h1>Seu equipamento em boas mãos.</h1>
+      <p>Notebooks, computadores, videogames e retro games. Atendimento especializado e laboratório próprio.</p>
+      <a class="btn" id="whatsHero" href="#">Solicitar orçamento</a>
+    </div>
+    <img src="leao.jpeg" alt="Logo do leão NoteLion Tec">
+  </section>
+  <section id="servicos">
+    <h2>Nossos serviços</h2>
+    <div class="carousel" id="carousel">
+      <article class="service"><h3>Notebooks</h3><p>Manutenção, limpeza, upgrades, troca de SSD e reparos em placas.</p></article>
+      <article class="service"><h3>Computadores</h3><p>Diagnóstico, manutenção preventiva e corretiva, montagem e upgrades.</p></article>
+      <article class="service"><h3>Videogames</h3><p>Assistência técnica para consoles, controles e manutenção especializada.</p></article>
+      <article class="service"><h3>Retro Games</h3><p>Manutenção e recuperação de consoles clássicos.</p></article>
+      <article class="service"><h3>PC Gamer</h3><p>Montagem personalizada, limpeza e otimização do seu computador.</p></article>
+      <article class="service"><h3>Laboratório próprio</h3><p>Atendimento técnico e análise especializada dos equipamentos.</p></article>
+    </div>
+    <div class="controls"><button type="button" id="prev" aria-label="Serviço anterior">&#8592;</button><button type="button" id="next" aria-label="Próximo serviço">&#8594;</button></div>
+  </section>
+  <section id="sobre">
+    <div class="about">
+      <h2>Sobre a NoteLion Tec</h2>
+      <p>A HeadShot Infogame agora é <strong>NoteLion Tec!</strong></p>
+      <p>Mudamos de nome, mas nossa essência continua a mesma. Seguimos com o mesmo atendimento, compromisso, qualidade e dedicação que nossos clientes já conhecem.</p>
+      <p>Continuamos oferecendo assistência técnica especializada em notebooks, computadores, videogames e retro games, com laboratório próprio e profissionalismo.</p>
+      <p><strong>Nome novo, mesma confiança e a qualidade de sempre!</strong></p>
+    </div>
+  </section>
+  <section id="contato">
+    <div class="contact">
+      <h2>Entre em contato</h2>
+      <p>Solicite seu orçamento e tire suas dúvidas sobre nossos serviços.</p>
+      <p><strong>WhatsApp:</strong> <span id="numero">Número a confirmar</span></p>
+      <p><strong>Endereço:</strong> Rua Cantagalo, 85 – Tatuapé, São Paulo – SP</p>
+      <p><strong>Horário:</strong> Segunda a sexta, das 9h30 às 17h30. Sábado, das 10h às 13h.</p>
+      <a class="btn" id="whatsContact" href="#">Conversar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+<footer>NoteLion Tec &copy; <span id="ano"></span> – Assistência técnica</footer>
+<script>
+  // Coloque aqui o WhatsApp com DDI 55, DDD e número, somente dígitos.
+  // Exemplo: 5511999999999 (substitua pelo número real).
+  const whatsapp = "";
+  const mensagem = "Olá! Vim pelo site da NoteLion Tec e gostaria de um orçamento.";
+  const link = "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(mensagem);
+  if (whatsapp) {
+    document.getElementById("numero").textContent = whatsapp;
+    for (const id of ["whatsHero","whatsContact"]) {
+      const a=document.getElementById(id); a.href=link; a.target="_blank"; a.rel="noopener";
+    }
+  } else {
+    for (const id of ["whatsHero","whatsContact"]) {
+      const a=document.getElementById(id); a.removeAttribute("href"); a.setAttribute("aria-disabled","true");
+    }
+  }
+  document.getElementById("ano").textContent=new Date().getFullYear();
+  const carousel=document.getElementById("carousel");
+  document.getElementById("prev").addEventListener("click",()=>carousel.scrollBy({left:-295,behavior:"smooth"}));
+  document.getElementById("next").addEventListener("click",()=>carousel.scrollBy({left:295,behavior:"smooth"}));
+</script>
+</body>
+</html>
