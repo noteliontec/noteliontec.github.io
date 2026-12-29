@@ -69,13 +69,25 @@ body {
 body::before {content:none;display:none}
 .service,.about,.contact {background:rgba(10,16,27,.82);backdrop-filter:blur(3px)}
 @media(max-width:768px){body{background-size:auto 100vh;background-attachment:scroll}}
+
+.reviews-intro{margin:0 0 16px}
+.review{flex:0 0 320px;scroll-snap-align:start;background:rgba(10,16,27,.88);border:1px solid #223854;border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.review-author{display:flex;align-items:center;gap:12px}
+.review-avatar{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#123353;color:#5dccff;font-weight:700}
+.review-stars{color:#fbbc04;font-size:24px;letter-spacing:2px;margin:8px 0}
+.review p{margin:0 0 12px;flex:1}
+.review-source{font-size:13px;color:var(--muted)}
+.review-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.review-actions .btn-secondary{background:transparent;border:1px solid #28577b}
+@media(max-width:650px){.review{flex-basis:min(85%,320px)}}
+
 </style>
 </head>
 <body>
 <header>
   <nav class="wrap">
     <a class="brand" href="#"><img src="leao.jpeg" alt="Leão NoteLion Tec">Note<span>Lion</span> Tec</a>
-    <div class="links"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><a href="#localizacao">Localização</a><a href="https://www.instagram.com/noteliontec/" target="_blank" rel="noopener">Instagram</a></div>
+    <div class="links"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#avaliacoes">Avaliações</a><a href="#contato">Contato</a><a href="#localizacao">Localização</a><a href="https://www.instagram.com/noteliontec/" target="_blank" rel="noopener">Instagram</a></div>
   </nav>
 </header>
 <main class="wrap">
@@ -109,6 +121,48 @@ body::before {content:none;display:none}
       <p><strong>Nome novo, mesma confiança e a qualidade de sempre!</strong></p>
     </div>
   </section>
+
+  <section id="avaliacoes">
+    <h2>O que nossos clientes dizem</h2>
+    <p class="reviews-intro">Confira alguns comentários publicados no Google sobre nossos serviços.</p>
+    <div class="carousel" id="reviewCarousel" role="region" aria-label="Avaliações dos clientes" tabindex="0">
+      <article class="review">
+      <div class="review-author"><span class="review-avatar" aria-hidden="true">D</span><strong>Diney dos Santos</strong></div>
+      <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+      <p>“Excelente no trabalho que faz, a manutenção que fez no meu console ficou perfeita, teve até melhorias e tudo isso com um preço justo. Ótimo custo-benefício, ótimo atendimento, cumpre os prazos de concerto, faz manutenção não só de consoles …”</p>
+      <span class="review-source">Avaliação no Google</span>
+    </article><article class="review">
+      <div class="review-author"><span class="review-avatar" aria-hidden="true">L</span><strong>Luis Bertorelli</strong></div>
+      <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+      <p>“Já levei diversos computadores para o Alexandre, desde MacBooks até um laptop Alienware antigo de 2007. Ele não só consertou o alto-falante desse Alienware como também fez um verdadeiro milagre na placa-mãe, que havia sido danificada após …”</p>
+      <span class="review-source">Avaliação no Google</span>
+    </article><article class="review">
+      <div class="review-author"><span class="review-avatar" aria-hidden="true">C</span><strong>cão raivoso</strong></div>
+      <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+      <p>“Ótimo atendimento, serviço executado por profissional. Recomendo. Arrumou meu sega Saturno que muitos já tinham condenado.”</p>
+      <span class="review-source">Avaliação no Google</span>
+    </article><article class="review">
+      <div class="review-author"><span class="review-avatar" aria-hidden="true">F</span><strong>Fellipe</strong></div>
+      <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+      <p>“Deixei meu Nintendo 64 pra fazer manutenção preventiva e troca de carcaça com o Alexandre e o resultado ficou incrível!!! Ele é bastante profissional, atencioso e o principal, preços justos! Recomendo de +”</p>
+      <span class="review-source">Avaliação no Google</span>
+    </article><article class="review">
+      <div class="review-author"><span class="review-avatar" aria-hidden="true">R</span><strong>Renata Arakaki</strong></div>
+      <div class="review-stars" aria-label="5 de 5 estrelas">★★★★★</div>
+      <p>“Excelente! 👏”</p>
+      <span class="review-source">Avaliação no Google</span>
+    </article>
+    </div>
+    <div class="controls">
+      <button type="button" id="reviewPrev" aria-label="Avaliação anterior">&#8592;</button>
+      <button type="button" id="reviewNext" aria-label="Próxima avaliação">&#8594;</button>
+    </div>
+    <div class="review-actions">
+      <a class="btn" href="https://share.google/nlO5jMGugXvLZfjBt" target="_blank" rel="noopener noreferrer">Ver avaliações no Google</a>
+      <a class="btn btn-secondary" href="https://share.google/nlO5jMGugXvLZfjBt" target="_blank" rel="noopener noreferrer">Deixe sua avaliação</a>
+    </div>
+  </section>
+
   <section id="contato">
     <div class="contact">
       <h2>Entre em contato</h2>
@@ -149,6 +203,14 @@ body::before {content:none;display:none}
   const carousel=document.getElementById("carousel");
   document.getElementById("prev").addEventListener("click",()=>carousel.scrollBy({left:-295,behavior:"smooth"}));
   document.getElementById("next").addEventListener("click",()=>carousel.scrollBy({left:295,behavior:"smooth"}));
+  const reviewCarousel=document.getElementById("reviewCarousel");
+  for(const [id,direction] of [["reviewPrev",-1],["reviewNext",1]]){
+    document.getElementById(id).addEventListener("click",()=>{
+      const card=reviewCarousel.querySelector(".review");
+      const step=card.getBoundingClientRect().width+parseFloat(getComputedStyle(reviewCarousel).gap);
+      reviewCarousel.scrollBy({left:direction*step,behavior:"smooth"});
+    });
+  }
 </script>
 </body>
 </html>
